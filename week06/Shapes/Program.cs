@@ -4,6 +4,9 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello World! This is the Shapes Project.");
+        Square square = new Square("blue", 5);
+        Console.WriteLine("Square color: " + square.GetColor());
+        Console.WriteLine("Square area: " + square.GetArea());
+       
     }
 }
