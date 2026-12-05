@@ -1,0 +1,3 @@
+170
+EternalGoal,Scripture Studies,Read Sripture,100
+ChecklistGoal,Temple Attendance,Attend Temple,10,2,2,50
